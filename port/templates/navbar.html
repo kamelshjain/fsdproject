@@ -1,0 +1,47 @@
+<nav class="navbar navbar-expand-lg navbar-dark" style="background-color: #1b1b1b;">
+  <div class="container-fluid">
+    <a class="navbar-brand ms-5 m-2" style="padding-right: 450px; color: orange;" href="#">Design Diaries</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav">
+        <!-- Static Links -->
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="/" style="color: orange;">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="{% url 'project' %}" style="color: orange;">Projects</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="{% url 'contact' %}" style="color: orange;">Contact</a>
+        </li> 
+        <li class="nav-item">
+          <a class="nav-link" href="{% url 'about' %}" style="color: orange;">About</a>
+        </li>
+
+        <!-- Conditional Links Based on User Authentication -->
+        {% if user.is_authenticated %}
+          <li class="nav-item">
+            <span class="nav-link" style="color: orange;">Hello, {{ user.first_name }}</span>
+          </li>
+          <li class="nav-item">
+            <!-- Logout via POST -->
+            <form method="POST" action="{% url 'logout' %}" style="display: inline;">
+              {% csrf_token %}
+              <button type="submit" class="btn btn-link nav-link" style="color: orange; text-decoration: none;">Logout</button>
+            </form>
+          </li>
+        {% else %}
+          <li class="nav-item">
+            <a class="nav-link" href="{% url 'signup' %}" style="color: orange;">Login</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="{% url 'login' %}" style="color: orange;"></a>
+          </li>
+        {% endif %}
+        
+      </ul>
+    </div>
+  </div>
+</nav>

@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{%load static %}
+{% block containt1 %}
+
+
+
+<div class="container">
+    <div class="card-container">
+      <!-- Card 1 -->
+      <div class="card5">
+        <img src="{%static 'images/co.png'%}" alt="Card Image 1">
+        </div>
+        </div>
+      
+  </div>
+<div>
+    <div class="promo-section">
+        <h2>Let us maximise your company's potential</h2>
+        <a href={% url 'project' %} class="cta-button">Find Out More</a>
+    </div>
+    
+    <footer>
+        <h1 style="color: orange">Design Diaries</h1>
+        <p style="color: white">The Diary Where Creativity Never Sleeps</p>
+    
+        <nav>
+            <a href={% url 'home' %}>Home</a>
+            <a href={% url 'project' %}>Projects</a>
+            <a href={% url 'about' %}>About</a>
+            
+            <a href="#">Contact</a>
+        </nav>
+    
+        <div class="social-icons">
+            <a href="https://www.instagram.com/design_1_diaries_?igsh=bzF2NGx4bHhxNHAz&utm_source=qr" target="_blank" aria-label="YouTube"><img src="{%static 'images/insta.png'%}" alt="" width="30px" height="30px"class="social-ink "></a>
+            <a href="#" target="_blank" aria-label="Instagram"><img src="{%static 'images/fb.png'%}" alt="" width="30px" height="30px"class="social-ink "></a>
+            <a href="#" target="_blank" aria-label="Twitter"><img src="{%static 'images/x.png'%}" alt="" width="30px" height="30px"class="social-ink "></a>
+           
+        </div>
+    
+        <div class="copyright">
+            Copyright &copy; 2024 Design Diaries. All rights reserved. Design Diaries Ltd. Registered in England and Wales. VAT number 123456789.
+        </div>
+    </footer></div>
+{% endblock containt1%}

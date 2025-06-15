@@ -1,0 +1,123 @@
+{% extends "base.html" %}
+{%load static %}
+{% block containt1 %}
+   <!-- First Card -->
+   <div class="card50">
+    <div class="card50-body text-center">
+      <h1>GLIMPSE</h1>
+    </div>
+  </div>
+
+  <div class="container10">
+    <!-- Left Section -->
+    <div class="left-section">
+      <h1>Glimpse</h1>
+
+      <div>
+        <p class="info-title"><h3>Client</h3></p>
+        <p class="info-item">Design Thetha</p>
+      </div>
+
+      <div>
+        <p class="info-title"><h3>Category</h3></p>
+        <p class="info-item">Logo Design</p>
+      </div>
+      <div>
+        <p class="info-title"><h3>Contributors</h3></p>
+        <p class="info-item">Sakshi kumari</p>
+        <p class="info-item">Kamlesh Jain</p>
+      </div>
+
+      <a href={% url 'project' %} class="back-btn">Back To Projects</a>
+    </div>
+
+    <!-- Right Section -->
+    <div class="right-section">
+      <h2>Project Summary</h2>
+      <p>
+        Glimpse is a premium beverage company specializing in authentic Russian drinks crafted in collaboration 
+        with the world’s top chefs. Our signature product combines tradition and sophistication, delivering a 
+        luxurious experience directly to your doorstep.With a focus on glamour and authenticity, 
+        Glimpse caters to adults seeking high-quality drinks that stand out.
+      </p>
+    </div>
+  </div>
+
+
+  <!-- glimpse project 1stcard  -->
+
+  <div class="row my-5">
+    <div class="container">
+        <div class="card-container">
+            <!-- Card 1 -->
+            <div class="card51">
+              <img src="glimpse_sak2.jpg" alt="Card Image 1">
+              
+            </div>
+          <!-- Card 2 -->
+          <div class="card51">
+            <img src="{%static 'images/glimpse_k.jpg'%}" alt="Card Image 2">
+          </div>
+        </div>
+      </div>  
+    </div>
+<!-- glimpse project 2ndcard  -->
+
+    <div class="row my-5">
+      <div class="container">
+          <div class="card-container">
+              <!-- Card 1 -->
+          <div class="card52">
+            <img src="{%static 'images/logono1.png'%}" alt="Card Image 1">
+          </div>     
+            <!-- Card 2 -->
+            <div class="card52">
+              <img src="{%static 'images/glimpse_kam2.png'%}" alt="Card Image 2">
+          
+            </div>
+          </div>
+        </div>  
+      </div>
+      <!-- glimpse project 3rdcard  -->
+      <div class="row my-5">
+        <div class="container">
+            <div class="card-container">
+        
+              <!-- Card 2 -->
+              <div class="card52">
+                <img src="{%static 'glimpse_k3.png'%}" alt="Card Image 2">
+            
+              </div>
+            </div>
+          </div>  
+        </div>
+<div>
+<div class="promo-section">
+    <h2>Let us maximise your company's potential</h2>
+    <a href={% url 'project' %} class="cta-button">Find Out More</a>
+</div>
+
+<footer>
+    <h1 style="color: orange">Design Diaries</h1>
+    <p style="color: white">The Diary Where Creativity Never Sleeps</p>
+
+    <nav>
+        <a href={% url 'home' %}>Home</a>
+        <a href={% url 'project' %}>Projects</a>
+        <a href={% url 'about' %}>About</a>
+        
+        <a href="#">Contact</a>
+    </nav>
+
+    <div class="social-icons">
+        <a href="https://www.instagram.com/design_1_diaries_?igsh=bzF2NGx4bHhxNHAz&utm_source=qr" target="_blank" aria-label="YouTube"><img src="{%static 'images/insta.png'%}" alt="" width="30px" height="30px"class="social-ink "></a>
+        <a href="#" target="_blank" aria-label="Instagram"><img src="{%static 'images/fb.png'%}" alt="" width="30px" height="30px"class="social-ink "></a>
+        <a href="#" target="_blank" aria-label="Twitter"><img src="{%static 'images/x.png'%}" alt="" width="30px" height="30px"class="social-ink "></a>
+       
+    </div>
+
+    <div class="copyright">
+        Copyright &copy; 2024 Design Diaries. All rights reserved. Design Diaries Ltd. Registered in England and Wales. VAT number 123456789.
+    </div>
+</footer></div>
+{% endblock containt1%}
